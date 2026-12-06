@@ -703,6 +703,13 @@ async function recentVoyageActivities(env,row,page=1){
         :sportType,
       visibility:['everyone','followers_only','only_me'].includes(a.visibility)?a.visibility:'unknown',
       distanceMeters:Number.isFinite(distance)?Math.round(distance):null,
+      movingTimeSeconds:optionalMetric(a.moving_time,1,604800),
+      averageHeartRateBpm:optionalMetric(a.average_heartrate,20,300),
+      maxHeartRateBpm:optionalMetric(a.max_heartrate,20,300),
+      averageCadence:optionalMetric(a.average_cadence,0,300),
+      elevationGainMeters:optionalMetric(a.total_elevation_gain,0,30000),
+      averageSpeedMetersPerSecond:optionalMetric(a.average_speed,0,100),
+      maxSpeedMetersPerSecond:optionalMetric(a.max_speed,0,100),
       // Le tracé résumé fourni par Strava permet à Voyage d'afficher une
       // carte dès l'import, avant le chargement du flux GPS détaillé.
       summaryPolyline:typeof a.map?.summary_polyline==='string'&&
