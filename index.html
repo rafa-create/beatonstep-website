@@ -520,8 +520,8 @@
           <figcaption>
             <strong data-fr>Import</strong>
             <strong data-en>Import</strong>
-            <span data-fr>Fichiers copiés dans l’app. Ensuite : Analyser BPM.</span>
-            <span data-en>Files copied into the app. Next: Analyze BPM.</span>
+            <span data-fr>Fichiers copiés dans l’app, analyse BPM automatique en arrière-plan.</span>
+            <span data-en>Files copied into the app, automatic background BPM analysis.</span>
           </figcaption>
         </figure>
       </div>
@@ -545,8 +545,8 @@
           <figcaption>
             <strong data-fr>Bibliothèque</strong>
             <strong data-en>Library</strong>
-            <span data-fr>Tes playlists YouTube, détection BPM (YouTube ne fournit pas le tempo).</span>
-            <span data-en>Your YouTube playlists, BPM detection (YouTube doesn’t provide tempo).</span>
+            <span data-fr>Tes playlists YouTube importées, analyse BPM automatique en arrière-plan.</span>
+            <span data-en>Your imported YouTube playlists, automatic background BPM analysis.</span>
           </figcaption>
         </figure>
       </div>
@@ -570,8 +570,8 @@
           <figcaption>
             <strong data-fr>Bibliothèque</strong>
             <strong data-en>Library</strong>
-            <span data-fr>Import des titres Apple Music, analyse BPM en file.</span>
-            <span data-en>Import Apple Music tracks, queued BPM analysis.</span>
+            <span data-fr>Titres Apple Music importés, analyse BPM automatique en arrière-plan.</span>
+            <span data-en>Imported Apple Music tracks, automatic background BPM analysis.</span>
           </figcaption>
         </figure>
       </div>
@@ -595,8 +595,8 @@
           <figcaption>
             <strong data-fr>Bibliothèque</strong>
             <strong data-en>Library</strong>
-            <span data-fr>Tes playlists Spotify importées, avec leur BPM.</span>
-            <span data-en>Your imported Spotify playlists, with their BPM.</span>
+            <span data-fr>Tes playlists Spotify importées, BPM analysés automatiquement en arrière-plan.</span>
+            <span data-en>Your imported Spotify playlists, BPM automatically analysed in the background.</span>
           </figcaption>
         </figure>
       </div>
@@ -732,6 +732,8 @@
               <p data-en>The mix is already there. Everything else, in Library.</p>
               <p data-fr><strong>YouTube, Apple Music, Spotify et Deezer</strong> — active la source, connecte ton compte dans Bibliothèque et choisis tes playlists.</p>
               <p data-en><strong>YouTube, Apple Music, Spotify and Deezer</strong> — enable the source, connect your account in Library, and choose your playlists.</p>
+              <p data-fr>L’analyse des BPM démarre automatiquement en arrière-plan après l’import de la playlist.</p>
+              <p data-en>BPM analysis starts automatically in the background after the playlist is imported.</p>
               
               
             </details>
@@ -874,16 +876,16 @@
                 <figure class="faq-schema">
                   <ol class="schema-flow">
                     <li><span data-fr>Mix : déjà tagué</span><span data-en>Mix: pre-tagged</span></li>
-                    <li><span data-fr>Musiques téléphone : analyse ~90 s</span><span data-en>Phone music: ~90 s analysis</span></li>
-                    <li><span data-fr>YouTube : saisie / détection</span><span data-en>YouTube: enter / detect</span></li>
-                    <li><span data-fr>Apple Music : saisie / détection</span><span data-en>Apple Music: enter / detect</span></li>
-                    <li><span data-fr>Spotify : saisie / détection</span><span data-en>Spotify: enter / detect</span></li>
-                    <li><span data-fr>Deezer : parfois fourni, sinon saisie / détection</span><span data-en>Deezer: sometimes provided, else enter / detect</span></li>
-                    <li><span data-fr>Sans BPM : ignoré</span><span data-en>No BPM: skipped</span></li>
+                    <li><span data-fr>Musiques téléphone : détection automatique à l’import</span><span data-en>Phone music: automatic detection on import</span></li>
+                    <li><span data-fr>YouTube : détection automatique à l’import / saisie manuelle possible</span><span data-en>YouTube: automatic detection on import / manual entry available</span></li>
+                    <li><span data-fr>Apple Music : détection automatique à l’import / saisie manuelle possible</span><span data-en>Apple Music: automatic detection on import / manual entry available</span></li>
+                    <li><span data-fr>Spotify : détection automatique à l’import / saisie manuelle possible</span><span data-en>Spotify: automatic detection on import / manual entry available</span></li>
+                    <li><span data-fr>Deezer : détection automatique à l’import / saisie manuelle possible</span><span data-en>Deezer: automatic detection on import / manual entry available</span></li>
+                    <li><span data-fr>Sans BPM : exclu du matching</span><span data-en>No BPM: excluded from matching</span></li>
                   </ol>
                 </figure>
-                <p data-fr>Sans tempo, un titre importé n’entre pas dans le matching. Mix démo : déjà tagué, lecture dans BeatOnStep. Fichiers téléphone : analyse (~90 s / piste) ou saisie. YouTube, Apple Music, Spotify : saisis ou « Détecter BPM » ; lecture dans leur app. Deezer : le tempo est parfois fourni, souvent pas — même geste.</p>
-                <p data-en>Without tempo, an imported track isn’t used for matching. Demo mix: already tagged, plays in BeatOnStep. Phone files: analysis (~90 s / track) or manual entry. YouTube, Apple Music, Spotify: enter it or “Detect BPM”; plays in their app. Deezer: tempo is sometimes provided, often not — same gesture.</p>
+                <p data-fr>Sans BPM, un titre importé n’entre pas dans le matching. Mix démo : déjà tagué, lecture dans BeatOnStep. Fichiers téléphone : analyse automatique après l’import. YouTube, Apple Music, Spotify et Deezer : analyse BPM automatique en arrière-plan après l’import de la playlist. Le bouton « Détecter BPM » permet aussi de relancer l’analyse sur un titre. Tu peux également saisir ou corriger son BPM manuellement. Lecture dans l’app source.</p>
+                <p data-en>Without BPM, an imported track isn’t used for matching. Demo mix: already tagged, plays in BeatOnStep. Phone files: automatic analysis after import. YouTube, Apple Music, Spotify and Deezer: BPM analysis runs automatically in the background after importing a playlist. You can also use “Detect BPM” to run the analysis again on an individual track. You can manually enter or correct its BPM too. Playback in the source app.</p>
               </details>
               <details class="faq-item">
                 <summary>
